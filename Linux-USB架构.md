@@ -1,0 +1,1 @@
+[Linux USB架构](http://www.cnblogs.com/dchipnau/p/5255353.html)
